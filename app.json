@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "sinav",
+    "slug": "sinav",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.mzrdev.sinav"
+    },
+    "ios": {
+      "bundleIdentifier": "com.mzrdev.sinav"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
